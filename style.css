@@ -11,28 +11,39 @@ main{
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+
     min-height: 100vh;
 
     display: flex;
     justify-content: center;
     align-items: center;
+
+    padding: 24px;
 }
 .card{
     display: flex;
-    justify-content: center;
     align-items: center;
     flex-direction: column;
+
     background-color: #030616;
-    min-height: auto;
-    padding-bottom: 300px;
-    padding-left: 175px;
-    padding-right: 175px;
-    padding-top: 24px;
+    min-height: 400px;
+    width: 450px;
     border-radius: 20px;
+
+    padding: 24px;
+    gap: 32px;
+}
+#logo {
+    max-width: 100%;
 }
 .scrambled-word{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 80px;
+    
     background-color: #4A5567;
-    padding-bottom: 20px;
-    padding-left: 40px;
-    padding-right: 40px;
+    border-radius: 8px;
 }
