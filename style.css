@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    min-height: 100vh;
+}
+main{
+    background-image: url("guess-the-word-master/guess-the-word-master/resources/bg-guess-the-word.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #030616;
+    min-height: auto;
+    padding-bottom: 300px;
+    padding-left: 175px;
+    padding-right: 175px;
+    padding-top: 24px;
+    border-radius: 20px;
+}
+.scrambled-word{
+    background-color: #4A5567;
+    padding-bottom: 20px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
