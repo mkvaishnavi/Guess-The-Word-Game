@@ -6,7 +6,7 @@ body{
     min-height: 100vh;
 }
 main{
-    background-image: url("guess-the-word-master/guess-the-word-master/resources/bg-guess-the-word.jpg");
+    background-image: url("guess-the-word-master/guess-the-word-master/resources/bg-guess-the-word-small.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -43,7 +43,23 @@ main{
 
     width: 100%;
     min-height: 80px;
-    
+
     background-color: #4A5567;
     border-radius: 8px;
+}
+.btn{
+    background-color: #C951E7;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 10px;
+}
+.btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-top: auto;
+    width: 100%;
+    gap: 24px;
+    padding: 24px;
 }
