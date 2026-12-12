@@ -1,33 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Guess The Word Game</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <main>
-            <div class="card">
-                <img id="logo" src="guess-the-word-master/guess-the-word-master/resources/word-scramblle-logo.svg" alt="logo">
-                <div class="scrambled-word" id="scrambledword">
-                    
-                </div>
-                
-                <div class="input-boxes">
-                    <input type="text">
-                    <input type="text">
-                    <input type="text">
-                    <input type="text">
-                    <input type="text">
-                    <input type="text">
-                </div>
-                <div class="btns">
-                    <button class="btn" onclick="generateRandomWord()">Random</button>
-                    <button class="btn">Reset</button>
-                </div>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Word Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main>
+        <div class="card">
+
+            <img
+                id="logo"
+                src="guess-the-word-master/guess-the-word-master/resources/word-scramblle-logo.svg"
+                alt="Word Scramble Logo"
+            >
+
+            <div class="scrambled-word" id="scrambledword"></div>
+
+            <div class="game-info">
+                <p>Tries: <span id="tries">0</span>/6</p>
+                <p>Mistakes: <span id="mistakes">0</span></p>
             </div>
-        </main>
-        <script src="main.js"></script>
-    </body>
+
+            <div class="input-boxes" id="input-boxes"></div>
+
+            <div class="btns">
+                <button class="btn" id="random-btn">Random</button>
+                <button class="btn" id="reset-btn">Reset</button>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+
+</body>
 </html>
